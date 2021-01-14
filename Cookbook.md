@@ -7,3 +7,5 @@ With the release of [v1.0](https://github.com/GetStream/react-native-activity-fe
    compressImageQuality={0.3}
 />
 ```
+
+[... more stuff will be added soon]
