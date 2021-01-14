@@ -7,5 +7,6 @@ With the release of [v1.0](https://github.com/GetStream/react-native-activity-fe
    compressImageQuality={0.3}
 />
 ```
+Internally we are using [react-native-image-crop-picker](https://github.com/ivpusic/react-native-image-crop-picker) library, for image picker and compression purpose.
 
 [... more stuff will be added soon]
